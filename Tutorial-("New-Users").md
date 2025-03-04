@@ -14,7 +14,7 @@ Let's get started !
 
 1. Make a directory in your C drive named `SamSysSupSvc`.
 2. Open the cab of the driver then copy the 2 drivers and the content of the x64 cab to the SamSysSupSvc folder you created.
-![TutorialImage](./Images/Tutorial_Images/FileCopy.png)
+- ![TutorialImage](https://github.com/BlueOutside/SamsungSystemSupportEngine-Patched/blob/6.3.3.0/Images/Tutorial_Images/FileCopy.png?raw=true)
 3. Open device manager and expand the other devices dropdown.
 4. Select a device (boxed text) and update it. Select `Browse my computer for drivers` --> `Let me select from a pilot list available on my computer` --> `Show all devices` --> `Have Disc`
  > Select the drivers you copied to `SamSysSupSvc`. Once installed, Samsung Settings and Samsung Continuity Service should automatically install. Once that's done you can uninstall the driver.
