@@ -5,7 +5,7 @@
 > The patch only applies to x86/64 PCs ! ARM PCs aren't supported for the time being
 
 You will need:
-- Version 6.3.3.0 of this driver : 
+- Version 6.3.3.0 of this driver : https://www.catalog.update.microsoft.com/Search.aspx?q=Samsung%20System%20Support%20Service%20
 - The patched SamsungSystemSupportEngine executable from the repo.
 - A *Samsung* phone
 - That's it !
