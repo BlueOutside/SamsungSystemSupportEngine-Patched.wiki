@@ -12,7 +12,7 @@ You will need:
 
 Let's get started !
 
-1. Open the cab of the driver then copy the content of the x64 cab to the `SamSysSupSvc` folder you had made back when you first did it for `1.5.5900.0`.
+1. Open the cab of the driver then copy the content of the settings_x64 cab to the `SamSysSupSvc` folder you had made back when you first did it for `1.5.5900.0`.
 > [!NOTE]
 > You do not need to copy the drivers except if `Samsung Settings` didn't update to 6.3.3.0 and you will need to follow the "New Users" tutorial a bit for that.
 
