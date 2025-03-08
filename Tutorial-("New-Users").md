@@ -23,7 +23,7 @@ Let's get started !
 ![Devices](https://github.com/BlueOutside/SamsungSystemSupportEngine-Patched/blob/6.3.3.0/Images/Tutorial_Images/Devices.png?raw=true)
  > Select the drivers you copied to `SamSysSupSvc`. Once installed, Samsung Settings and Samsung Continuity Service should automatically install. Once that's done you can uninstall the driver.
 5. Copy the patched engine you downloaded from the repo to the `SamSysSupSvc` folder you made.
-6. Launch a command prompt as **administrator** and type in this command : `sc create SamsungSystemSupportEngine Service binPath=C:\SamSysSupSvc\SamsungSystemSupportService.exe start=auto`.
+6. Launch a command prompt as **administrator** and type in this command : `sc create "SamsungSystemSupportEngine Service" binPath=C:\SamSysSupSvc\SamsungSystemSupportService.exe start=auto`.
 7. Reboot and **enjoy** !
 
 
