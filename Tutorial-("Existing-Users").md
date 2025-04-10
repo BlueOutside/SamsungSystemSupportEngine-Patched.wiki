@@ -2,7 +2,7 @@
 > You need to follow this tutorial if you alerady have `SamSysSupSvc` folder and have `Samsung Settings` OneUI 5.0 Book version working already !
 
 > [!IMPORTANT]
-> The patch only applies to x86/64 PCs ! ARM PCs aren't supported for the time being.
+> The patch only applies to x86/64 PCs running Windows 11! ARM PCs aren't supported for the time being.
 
 You will need:
 - Version 6.3.3.0 of this driver : https://www.catalog.update.microsoft.com/Search.aspx?q=Samsung%20System%20Support%20Service%20
