@@ -2,7 +2,7 @@
 > You need to follow this tutorial if you haven't ever tried to install Samsung System Support Engine (AKA run Samsung Settings) on your device !
 
 > [!IMPORTANT]
-> The patch only applies to x86/64 PCs ! ARM PCs aren't supported for the time being.
+> The patch only applies to x86/64 PCs running Windows 11! ARM PCs aren't supported for the time being.
 
 You will need:
 - A version of this driver that has a patched version of the engine on the repo (Each patched engine has it's own branch. The driver is a .CAB file which you can open in explorer) : https://www.catalog.update.microsoft.com/Search.aspx?q=Samsung%20System%20Support%20Service%20
