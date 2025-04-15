@@ -31,6 +31,10 @@ If you did the first steps correctly, you should end up with a similar content l
  > Select the drivers you copied to `SamSysSupSvc`. Once installed, Samsung Settings and Samsung Continuity Service should automatically install. Once that's done you can uninstall the driver.
 
 > [!NOTE]
+> In case the apps didn't automatically install, you can get them here:
+Settings: https://apps.microsoft.com/detail/9P2TBWSHK6HJ?hl=fr-fr&gl=FR Continuity service: https://apps.microsoft.com/detail/9ngw9k44gq5f?hl=fr-fr&gl=FR
+
+> [!NOTE]
 > In theory, you should be able to use ANY unknown devices that show up in the device manager to install the driver.
 
 5. Copy the patched engine you downloaded from the repo to the `SamSysSupSvc` folder you made.
